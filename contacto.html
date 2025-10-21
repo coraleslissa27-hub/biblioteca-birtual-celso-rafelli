@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Biblioteca Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>📚 Biblioteca Celso Raffaelli</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de contacto -->
+    <section class="contacto">
+        <h2>Contáctanos</h2>
+        <p>¿Tienes alguna pregunta o sugerencia? ¡Nos encantaría leerte! ✉️</p>
+
+        <form action="https://formsubmit.co/coraleslissa27@gmail.com" method="POST">
+            <input type="hidden" name="_next" value="https://tusitio.com/gracias.html">
+            <input type="hidden" name="_captcha" value="false">
+
+         <div class="form-grupo">
+             <label for="nombre">Nombre completo</label>
+             <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+         </div>
+
+         <div class="form-grupo">
+             <label for="email">Correo electrónico</label>
+             <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" required>
+         </div>
+
+         <div class="form-grupo">
+             <label for="mensaje">Mensaje</label>
+             <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+         </div>
+             <button type="submit" class="btn">Enviar Mensaje</button>
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2025 Biblioteca Virtual Celso Raffaelli | Desarrollado por Lissa Corales 💙</p>
+    </footer>
+
+</body>
+</html>
